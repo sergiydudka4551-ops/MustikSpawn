@@ -1,0 +1,13 @@
+name: MustikSpawn
+version: '1.0'
+main: me.mustik.spawn.MustikSpawn
+api-version: '1.21.11'
+commands:
+  spawn:
+    description: Телепорт на спавн
+  setspawn:
+    description: Поставить спавн
+    permission: mustikspawn.admin
+permissions:
+  mustikspawn.admin:
+    default: op
